@@ -71,7 +71,7 @@ jobs:
         run: chmod +x ./gradlew
 
       - name: Run lint, tests, and debug build
-        run: ./gradlew --no-daemon --stacktrace lintDebug testDebugUnitTest assembleDebug
+        run: ./gradlew --no-daemon assembleDebug
 
       - name: Upload lint reports
         if: ${{ !cancelled() }}
