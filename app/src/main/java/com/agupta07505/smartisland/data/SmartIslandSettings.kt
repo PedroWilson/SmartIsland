@@ -546,9 +546,9 @@ data class SmartIslandSettings(
         const val MIN_CONTENT_PILL_PERCENT = 100f
         const val MAX_CONTENT_PILL_PERCENT = 250f
         const val DEFAULT_CONTENT_PILL_PERCENT = 110f
-        const val MIN_WIDTH = 76f
+        const val MIN_WIDTH = 36f
         const val MAX_WIDTH = 180f
-        const val MIN_HEIGHT = 24f
+        const val MIN_HEIGHT = 14f
         const val MAX_HEIGHT = 60f
         const val MIN_CUTOUT_WIDTH = 12f
         const val MAX_CUTOUT_WIDTH = 120f
@@ -560,7 +560,7 @@ data class SmartIslandSettings(
         const val MAX_X_OFFSET = 300f
         const val MIN_Y_OFFSET = 0f
         const val MAX_Y_OFFSET = 80f
-        const val MIN_CORNER_RADIUS = 8f
+        const val MIN_CORNER_RADIUS = 4f
         const val MAX_CORNER_RADIUS = 40f
         const val MIN_OPACITY = 0.2f
         /** Landscape idle circle may go all the way to invisible. */
